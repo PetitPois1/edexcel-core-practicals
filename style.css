@@ -1,0 +1,20 @@
+/* Custom CSS */
+body {
+    -webkit-font-smoothing: antialiased;
+}
+
+table th, table td {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+}
+
+/* A simple pulse animation for the correct quiz answer */
+.correct-answer {
+    color: #10B981; /* Tailwind emerald-500 */
+    animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+}
